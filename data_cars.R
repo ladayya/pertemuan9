@@ -11,3 +11,7 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+#Mencari quartile 1,2 dan 3
+quantile(mtcars$mpg, probs = 0.25)
+quantile(mtcars$mpg, probs = 0.5)
+quantile(mtcars$mpg, probs = 0.75)
