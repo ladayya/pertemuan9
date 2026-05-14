@@ -12,5 +12,4 @@ for (i in 1:n){
 
 hist(mtcars$mpg)
 
-#penambahan syntax
-boxplot(mtcars$mpg)
+
