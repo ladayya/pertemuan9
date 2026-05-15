@@ -12,3 +12,4 @@ for (i in 1:n){
 
 hist(mtcars$mpg)
 hist(mtcars$cyl, col = "orange")
+hist(mtcars$disp, col = "yellow")
