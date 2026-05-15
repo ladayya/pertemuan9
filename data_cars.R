@@ -11,3 +11,9 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+#KODE SETELAH CLONNING
+hist(mtcars$mpg, 
+     main = "Histogram Konsumsi Bahan Bakar", 
+     xlab = "Miles per Gallon (mpg)", 
+     col = "lightblue")
