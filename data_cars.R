@@ -14,3 +14,4 @@ hist(mtcars$mpg)
 
 #penambahan Plot
 plot(mtcars$mpg,mtcars$disp)
+summary(mtcars$mpg)
