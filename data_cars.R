@@ -10,4 +10,9 @@ for (i in 1:n){
     status<-append(status,'rendah')
 }
 
-hist(mtcars$mpg)
+hist(
+  mtcars$mpg,
+     col = "skyblue",
+     main = "Histogram MPG",
+     xlab = "MPG"
+)
