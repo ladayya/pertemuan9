@@ -11,3 +11,9 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+#TAMBAH
+hist(mtcars$mpg,
+     main = 'histogram konsumsi bahan bakar',
+     xlab = 'milles per gallon',
+     col = 'cyan')
