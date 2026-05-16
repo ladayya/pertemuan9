@@ -1,3 +1,6 @@
+# Raffi saputra
+hist(cars$speed)
+mean(cars$dist)
 summary(mtcars)
 ratarata<-mean(mtcars$mpg)
 n<-length(mtcars)
