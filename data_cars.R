@@ -11,3 +11,7 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+#penambahan
+min(mtcars$mpg)
+max(mtcars$mpg)
