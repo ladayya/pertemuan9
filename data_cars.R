@@ -1,13 +1,11 @@
-summary(mtcars)
-ratarata<-mean(mtcars$mpg)
-n<-length(mtcars)
-status <- numeric(n)
-for (i in 1:n){
-  if (mtcars$mpg[i]>ratarata){
-    status[i]<-'tinggi'
-  }
-  else
-    status<-append(status,'rendah')
-}
+# --- Tugas 2: Eksplorasi Data Iris ---
+# Nama: Arfina Pratiwi
 
-hist(mtcars$mpg)
+# 1. Memuat data bawaan iris
+data(iris)
+
+# 2. Menampilkan ringkasan statistika deskriptif data bunga iris
+summary(iris)
+
+# 3. Menghitung rata-rata Panjang Kelopak (Sepal.Length)
+mean(iris$Sepal.Length)
