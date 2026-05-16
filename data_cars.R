@@ -11,3 +11,6 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+#penambahan Plot
+plot(mtcars$mpg,mtcars$disp)
