@@ -11,3 +11,5 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+head(mtcars$mpg)
+summary(mtcars$mpg)
