@@ -11,3 +11,6 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+boxplot(mtcars$mpg)
+var(mtcars$disp)
