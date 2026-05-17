@@ -11,3 +11,6 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+#menambahkan syntax (no.4)
+cat("ini adalah tugas untuk Eksplorasi di Github")
