@@ -1,3 +1,4 @@
+head(cars)
 summary(mtcars)
 ratarata<-mean(mtcars$mpg)
 n<-length(mtcars)
@@ -11,3 +12,5 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+korelasi_mobil <- cor(cars)
+print(korelasi_mobil)
