@@ -11,3 +11,8 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+plot(mtcars$hp, mtcars$mpg, 
+     main = "Korelasi Horsepower vs Jarak Tempuh", 
+     xlab = "Horsepower (HP)", 
+     ylab = "Miles Per Gallon (MPG)", 
+     col = "blue", pch = 16)
