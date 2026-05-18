@@ -11,3 +11,7 @@ for (i in 1:n){
 }
 
 hist(mtcars$mpg)
+
+#menambahkan syntax
+summary(mtcars)
+min(mtcars$mpg)
